@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Balik-Tanaw Waffles | Relive Your Childhood</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        display: ['Fredoka', 'sans-serif'],
+                    },
+                    colors: {
+                        waffle: {
+                            50: '#fffbea',
+                            100: '#fff1c5',
+                            200: '#ffe485',
+                            300: '#ffd146',
+                            400: '#ffbc1b',
+                            500: '#ff9d00',
+                            600: '#e27700',
+                            700: '#bb5202',
+                            800: '#984008',
+                            900: '#7c350b',
+                        },
+                        choco: '#4a2511',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Waffle Pattern Background */
+        .bg-waffle-pattern {
+            background-color: #fffbea;
+            background-image: 
+                linear-gradient(45deg, #fff1c5 25%, transparent 25%, transparent 75%, #fff1c5 75%, #fff1c5), 
+                linear-gradient(45deg, #fff1c5 25%, transparent 25%, transparent 75%, #fff1c5 75%, #fff1c5);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            background-attachment: fixed;
+        }
+        
+        .menu-dots {
+            flex-grow: 1;
+            border-bottom: 2px dotted #ffbc1b;
+            margin: 0 10px;
+            position: relative;
+            top: -6px;
+            opacity: 0.5;
+        }
+    </style>
+</head>
+<body class="bg-waffle-50 text-choco font-sans antialiased selection:bg-waffle-300 selection:text-choco">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 backdrop-blur-md bg-white/80 border-b border-waffle-200 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center gap-2">
+                    
+                    <img src="6330250876676673701_119-photoaidcom-cropped.jpg" alt="" style="width: 50px;">
+                    <span class="font-display font-bold text-2xl text-choco tracking-tight">Balik-Tanaw<span class="text-waffle-600">.</span></span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="font-bold text-choco hover:text-waffle-600 transition-colors">Home</a>
+                    <a href="#about" class="font-bold text-choco hover:text-waffle-600 transition-colors">Our Story</a>
+                    <a href="#menu" class="font-bold text-choco hover:text-waffle-600 transition-colors">Menu</a>
+                    <a href="#contact" class="px-5 py-2.5 bg-waffle-500 hover:bg-waffle-600 text-white rounded-full font-bold transition-all shadow-md hover:shadow-lg transform hover:-translate-y-0.5">Visit Us</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button class="text-choco hover:text-waffle-600 focus:outline-none">
+                        <i class="ph ph-list text-3xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-waffle-pattern">
+        <!-- Overlay gradient to make text readable -->
+        <div class="absolute inset-0 bg-gradient-to-b from-white/90 via-white/80 to-waffle-50/90 z-0"></div>
+        
+        <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 25px; margin-top: -100px;">
+                <img src="6330250876676673701_119-photoaidcom-cropped.jpg" alt="" style="width: 350px;">
+            </div>
+            
+            <h1 class="font-display text-5xl md:text-7xl font-bold text-choco mb-6 leading-tight">
+                Childhood memories in <br class="hidden md:block" />
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-waffle-500 to-waffle-700">every single bite.</span>
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-choco/80 font-medium mb-10">
+                A nostalgic twist on the Filipino Kanto-Style Pancake. Premium filled waffles crafted to bring you back to the good old days.
+            </p>
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-2xl bg-waffle-100 border border-waffle-300 text-waffle-800 font-bold text-sm mb-6 shadow-sm">
+                <div style="display: flex; flex-direction : column; align-items: center; justify-content: center;">
+                <div style="align-items: center; justify-content: center;">
+                    <img src="6330250876676673700_119-photoaidcom-cropped (1).jpg" alt="" style="width: 100px; align-items: center; justify-content: center;">
+                </div>
+                <div style="padding: 15px;">
+                        <span>A brand by Waffleria Co.</span>
+                </div>
+                </div>
+                
+            </div>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#menu" class="px-8 py-4 bg-choco hover:bg-choco/90 text-white rounded-full font-bold text-lg transition-all shadow-xl hover:shadow-2xl flex items-center justify-center gap-2">
+                    <i class="ph-bold ph-book-open"></i> See Our Menu
+                </a>
+                <a href="#contact" class="px-8 py-4 bg-white hover:bg-waffle-50 text-choco border-2 border-choco rounded-full font-bold text-lg transition-all shadow-md flex items-center justify-center gap-2">
+                    <i class="ph-bold ph-map-pin"></i> Find Our Store
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="font-display text-4xl font-bold text-choco mb-6">A twist on a classic favorite.</h2>
+                    <p class="text-lg text-choco/80 mb-6 leading-relaxed">
+                        The goal of Balik-Tanaw Waffles is to offer a variation of waffles where you get the benefit of a satisfying snack while tasting exciting new flavors. We stay true to the Filipino Kanto-Style Pancake you already love, but with a premium twist.
+                    </p>
+                    <p class="text-lg text-choco/80 mb-8 leading-relaxed">
+                        Our primary product isn't your usual waffle. We've added rich, nostalgic fillings that melt perfectly on your tongue, ensuring that middle to lower-income families in Valenzuela City can enjoy a high-quality treat without breaking the bank.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-8">
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-waffle-50 border border-waffle-100">
+                            <div class="p-3 bg-waffle-200 rounded-xl text-waffle-700">
+                                <i class="ph-fill ph-heart text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-choco">Nostalgia</h4>
+                                <p class="text-sm text-choco/70 mt-1">Transforming street treats into premium bites.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 p-4 rounded-2xl bg-waffle-50 border border-waffle-100">
+                            <div class="p-3 bg-waffle-200 rounded-xl text-waffle-700">
+                                <i class="ph-fill ph-star text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-choco">Quality</h4>
+                                <p class="text-sm text-choco/70 mt-1">Top-grade materials and exact methods.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="absolute inset-0 bg-waffle-300 rounded-[3rem] transform rotate-3 scale-105 opacity-50 z-0"></div>
+                    <div class="bg-choco rounded-[3rem] p-12 relative z-10 text-white shadow-2xl flex flex-col items-center justify-center text-center overflow-hidden">
+                        <!-- Decorative SVG Background -->
+                        <i class="ph-fill ph-quotes text-waffle-500/20 text-9xl absolute top-4 left-4"></i>
+                        
+                        <h3 class="font-display text-3xl font-bold mb-4 relative z-10">Innovation with Tradition</h3>
+                        <p class="text-waffle-100 text-lg relative z-10 italic">
+                            "We combine traditional Filipino flavors with authentic taste to bring you customer delight and strong community bonds."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="py-24 bg-waffle-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-waffle-600 font-bold tracking-wider uppercase text-sm">Taste the Memories</span>
+                <h2 class="font-display text-4xl md:text-5xl font-bold text-choco mt-2">Our Signature Menu</h2>
+                <div class="w-24 h-1.5 bg-waffle-400 mx-auto mt-6 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                
+                <!-- Waffle Flavors -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl shadow-waffle-200/50 border border-waffle-100 transition-transform duration-300 hover:-translate-y-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="ph-fill ph-cookie text-3xl text-waffle-500"></i>
+                        <h3 class="font-display text-2xl font-bold text-choco">Premium Waffles</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Choc-Nut</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱29</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Strawberry Choco</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱29</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Banana-Choco</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱39</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Ube-Keso Choco <span class="ml-2 text-xs bg-waffle-200 text-waffle-800 px-2 py-1 rounded-full align-middle">Best Seller</span></span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱39</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">S'mores</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱49</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl shadow-waffle-200/50 border border-waffle-100 transition-transform duration-300 hover:-translate-y-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="ph-fill ph-coffee text-3xl text-waffle-500"></i>
+                        <h3 class="font-display text-2xl font-bold text-choco">Beverages</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Iced Coffee</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱29</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Hot Coffee</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱39</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Tea (Classic/Flavored)</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱29</span>
+                        </div>
+                        <div class="flex items-center text-lg">
+                            <span class="font-bold text-choco">Bottled Water</span>
+                            <div class="menu-dots"></div>
+                            <span class="font-bold text-waffle-600">₱20</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Combos -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl shadow-waffle-200/50 border border-waffle-100 md:col-span-2 transition-transform duration-300 hover:-translate-y-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <i class="ph-fill ph-gift text-3xl text-waffle-500"></i>
+                        <h3 class="font-display text-2xl font-bold text-choco">Balik-Tanaw Combos <span class="text-base font-sans text-choco/60 font-normal ml-2">(Waffle + Drink)</span></h3>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-4">
+                        <!-- Combo Column 1 -->
+                        <div>
+                            <h4 class="text-sm font-bold text-waffle-500 uppercase tracking-wider mb-3">With Iced Coffee or Tea</h4>
+                            <div class="flex items-center text-lg mb-2">
+                                <span class="font-bold text-choco">Choc-Nut or Strawberry</span>
+                                <div class="menu-dots"></div>
+                                <span class="font-bold text-waffle-600">₱55</span>
+                            </div>
+                            <div class="flex items-center text-lg mb-2">
+                                <span class="font-bold text-choco">Banana or Ube-Keso</span>
+                                <div class="menu-dots"></div>
+                                <span class="font-bold text-waffle-600">₱65</span>
+                            </div>
+                            <div class="flex items-center text-lg mb-2">
+                                <span class="font-bold text-choco">S'mores</span>
+                                <div class="menu-dots"></div>
+                                <span class="font-bold text-waffle-600">₱75</span>
+                            </div>
+                        </div>
+                        <!-- Combo Column 2 -->
+                        <div>
+                            <h4 class="text-sm font-bold text-waffle-500 uppercase tracking-wider mb-3 mt-4 md:mt-0">With Hot Coffee</h4>
+                            <div class="flex items-center text-lg mb-2">
+                                <span class="font-bold text-choco">Choc-Nut or Strawberry</span>
+                                <div class="menu-dots"></div>
+                                <span class="font-bold text-waffle-600">₱65</span>
+                            </div>
+                            <div class="flex items-center text-lg mb-2">
+                                <span class="font-bold text-choco">Banana or Ube-Keso</span>
+                                <div class="menu-dots"></div>
+                                <span class="font-bold text-waffle-600">₱75</span>
+                            </div>
+                            <div class="flex items-center text-lg mb-2">
+                                <span class="font-bold text-choco">S'mores</span>
+                                <div class="menu-dots"></div>
+                                <span class="font-bold text-waffle-600">₱85</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Add Ons -->
+                <div class="bg-choco rounded-3xl p-8 shadow-xl text-white md:col-span-2">
+                    <h3 class="font-display text-2xl font-bold mb-6 text-waffle-300">Add-Ons & Extras</h3>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Ube <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Chocolate <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Strawberry <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Banana <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Marshmallow <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Crushed Graham <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Choc-Nut <span class="text-waffle-300 font-bold ml-1">+₱10</span></span>
+                        <span class="bg-white/10 px-4 py-2 rounded-full border border-white/20">Extra Ice/Sugar <span class="text-waffle-300 font-bold ml-1">+₱5</span></span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-20 bg-white border-t border-waffle-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 bg-waffle-50 rounded-[3rem] overflow-hidden shadow-lg border border-waffle-100">
+                
+                <div class="p-12 md:p-16 flex flex-col justify-center">
+                    <h2 class="font-display text-4xl font-bold text-choco mb-4">Come Visit Us!</h2>
+                    <p class="text-choco/70 mb-8 text-lg">We accept walk-ins and direct online orders via our social media pages. Drop by and grab a warm bite!</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-waffle-200 p-3 rounded-full text-waffle-700 mt-1">
+                                <i class="ph-fill ph-map-pin text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-choco text-lg">Store Location</h4>
+                                <p class="text-choco/80">9A Gov. I. Santiago Street<br>Malinta, Valenzuela City</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="bg-waffle-200 p-3 rounded-full text-waffle-700 mt-1">
+                                <i class="ph-fill ph-phone text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-choco text-lg">Contact Us</h4>
+                                <p class="text-choco/80">09074683751</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="bg-waffle-200 p-3 rounded-full text-waffle-700 mt-1">
+                                <i class="ph-fill ph-globe text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-choco text-lg">Website</h4>
+                                <a href="http://www.waffleria.co" target="_blank" class="text-waffle-600 hover:text-waffle-700 font-semibold transition-colors">www.waffleria.co</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Abstract Map/Graphic Area -->
+                <div class="bg-waffle-200 relative min-h-[300px] flex items-center justify-center p-8 overflow-hidden">
+                    <!-- Abstract circles representing a map pin location -->
+                    <div class="absolute w-96 h-96 bg-waffle-300 rounded-full opacity-50 blur-3xl mix-blend-multiply"></div>
+                    <div class="absolute w-72 h-72 bg-white rounded-full opacity-40 blur-2xl right-0 bottom-0"></div>
+                    
+                    <div class="relative z-10 text-center">
+                        <div class="w-24 h-24 bg-choco rounded-full flex items-center justify-center mx-auto mb-4 shadow-xl shadow-choco/20 animate-bounce">
+                            <i class="ph-fill ph-storefront text-4xl text-waffle-400"></i>
+                        </div>
+                        <h3 class="font-display font-bold text-2xl text-choco">Valenzuela City</h3>
+                        <p class="text-choco/70 font-medium mt-2 bg-white/50 px-4 py-1 rounded-full inline-block backdrop-blur-sm">Open Daily</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-choco text-white pt-16 pb-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12 border-b border-white/10 pb-12">
+                <div class="mb-8 md:mb-0 text-center md:text-left">
+                    <div class="flex items-center gap-2 justify-center md:justify-start mb-4">
+                        <img src="6330250876676673701_119-photoaidcom-cropped.jpg" alt="" style="width: 50px;">
+                        <span class="font-display font-bold text-3xl tracking-tight">Balik-Tanaw<span class="text-waffle-400">.</span></span>
+                    </div>
+                    <p class="text-white/60 max-w-sm">Bringing back childhood memories with premium, Filipino-inspired Kanto-style waffles.</p>
+                </div>
+                
+                <div class="flex gap-4">
+                    <a href="https://www.facebook.com/profile.php?id=61581593043501#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-waffle-500 hover:text-choco transition-all duration-300 text-xl">
+                        <i class="ph-fill ph-facebook-logo"></i>
+                    </a>
+                    <a href="https://www.instagram.com/waffleriaco/" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-waffle-500 hover:text-choco transition-all duration-300 text-xl">
+                        <i class="ph-fill ph-instagram-logo"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@waffleriaco" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center hover:bg-waffle-500 hover:text-choco transition-all duration-300 text-xl">
+                        <i class="ph-fill ph-tiktok-logo"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row justify-between items-center text-sm text-white/40">
+                <p>&copy; 2026 Balik-Tanaw Waffles by Waffleria Co. All Rights Reserved.</p>
+                <p class="mt-2 md:mt-0">Designed for Valenzuela City.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
